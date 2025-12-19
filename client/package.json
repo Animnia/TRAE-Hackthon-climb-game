@@ -1,0 +1,16 @@
+{
+  "name": "climb-game-client",
+  "version": "1.0.0",
+  "description": "High difficulty climbing physics game with level editor",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "matter-js": "^0.19.0"
+  },
+  "devDependencies": {
+    "electron": "^28.1.0"
+  }
+}
